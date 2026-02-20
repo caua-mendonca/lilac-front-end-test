@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Detalhes do produto — Lilac. Veja fotos, preço, opções de parcelamento e compre com segurança."
+    />
+    <title>Lilac — Produto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css?v=3" />
+  </head>
+
+  <body>
+    <a class="sr-only sr-only--focusable" href="#main-content">Ir para o conteúdo principal</a>
+
+    <div class="topbar">
+      <span class="topbar__text">Digite o texto informativo aqui</span>
+      <img class="topbar__img" src="assets/img/banners/topbar.svg" alt="Digite o texto informativo aqui" />
+    </div>
+
+    <header class="header">
+      <div class="container">
+        <div class="header__row">
+          <div class="header__left">
+            <div class="category-menu">
+              <button class="iconbtn" type="button" aria-label="Abrir menu de categorias" aria-expanded="false" data-menu-open>
+                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </button>
+              <div class="category-menu__dropdown" aria-hidden="true">
+                <div class="category-menu__head" data-menu-open>
+                  <span class="category-menu__head-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                      <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    </svg>
+                  </span>
+                  <span class="category-menu__head-title">MAIS CATEGORIAS</span>
+                </div>
+                <ul class="category-menu__list">
+                  <li><a href="categoria.html?cat=Camisetas">Camisetas <svg class="category-menu__chevron" viewBox="0 0 12 8" fill="none"><path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+                  <li><a href="categoria.html?cat=Calçados">Calçados</a></li>
+                  <li><a href="categoria.html?cat=Bolsas">Bolsas <svg class="category-menu__chevron" viewBox="0 0 12 8" fill="none"><path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+                  <li><a href="categoria.html?cat=Óculos">Óculos</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="search-menu">
+              <button class="iconbtn" type="button" aria-label="Buscar produtos" data-search-open>
+                <img src="assets/img/icons/ui-search.svg" alt="" width="16" height="16" aria-hidden="true" />
+              </button>
+              <form class="searchbar" role="search" aria-label="Buscar produtos no site" action="#" method="get" aria-hidden="true">
+                <span class="searchbar__icon">
+                  <img src="assets/img/icons/ui-search.svg" alt="" width="16" height="16" aria-hidden="true" />
+                </span>
+                <label class="sr-only" for="search">Buscar produtos</label>
+                <input id="search" type="search" placeholder="Digite o que você procura" autocomplete="off" />
+                <button class="searchbar__close" type="button" data-search-close aria-label="Fechar busca">×</button>
+              </form>
+            </div>
+          </div>
+
+          <a class="header__brand" href="home.html">
+            <img src="assets/img/icons/brand-logo-lilac.svg" alt="Lilac — Página inicial" class="header__logo" />
+          </a>
+
+          <div class="header__actions">
+            <div class="user-menu">
+              <button class="iconbtn" type="button" aria-label="Minha conta" data-user-toggle>
+                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    d="M12 12a4.5 4.5 0 1 0-4.5-4.5A4.5 4.5 0 0 0 12 12Zm0 2c-4.5 0-8 2.3-8 5v1h16v-1c0-2.7-3.5-5-8-5Z"
+                    fill="currentColor"
+                    opacity="0.9"
+                  />
+                </svg>
+              </button>
+              <div class="user-menu__dropdown" aria-hidden="true">
+                <a href="cadastro.html">Cadastrar</a>
+                <a href="login.html">Entrar</a>
+                <span class="user-menu__avatar">
+                  <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M12 12a4.5 4.5 0 1 0-4.5-4.5A4.5 4.5 0 0 0 12 12Zm0 2c-4.5 0-8 2.3-8 5v1h16v-1c0-2.7-3.5-5-8-5Z" fill="currentColor" opacity="0.9" />
+                  </svg>
+                </span>
+              </div>
+            </div>
+
+            <button class="iconbtn cartbtn" type="button" aria-label="Abrir sacola de compras" data-drawer-open>
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path
+                  d="M7 9V7a5 5 0 0 1 10 0v2h3l-1 12H5L4 9h3Zm2 0h6V7a3 3 0 0 0-6 0v2Z"
+                  fill="currentColor"
+                  opacity="0.9"
+                />
+              </svg>
+              <span id="cart-count" class="badge" aria-live="polite" aria-atomic="true">0</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </header>
+
+    <nav id="mobile-menu" class="mobile-menu mobile-only" aria-label="Menu principal" aria-hidden="true">
+      <div class="mobile-menu__backdrop" data-menu-close></div>
+      <div class="mobile-menu__panel" role="dialog" aria-label="Menu">
+        <div class="mobile-menu__head">
+          <span class="mobile-menu__title">MENU</span>
+          <button class="mobile-menu__close" type="button" data-menu-close aria-label="Fechar menu">×</button>
+        </div>
+
+        <div class="mobile-menu__social">
+          <a href="https://wa.me/5516999999999" class="mobile-menu__social-btn" aria-label="WhatsApp" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.29-.15-1.7-.84-1.96-.93-.27-.1-.46-.15-.65.14-.19.3-.74.94-.91 1.13-.17.19-.34.22-.63.07-.29-.14-1.22-.45-2.33-1.43-.86-.77-1.44-1.72-1.61-2.01-.17-.29-.02-.45.13-.59.13-.13.29-.34.43-.51.15-.17.19-.29.29-.48.1-.2.05-.37-.02-.51-.07-.15-.65-1.57-.89-2.15-.24-.57-.48-.49-.65-.5h-.56c-.19 0-.51.07-.77.37-.27.29-1.02 1-1.02 2.43s1.04 2.82 1.19 3.02c.14.19 2.05 3.13 4.97 4.39.69.3 1.23.48 1.65.61.7.22 1.33.19 1.83.12.56-.08 1.7-.7 1.94-1.37.24-.67.24-1.25.17-1.37-.07-.12-.27-.19-.56-.34m-5.42 7.4h-.03a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 6.99c0 5.46-4.44 9.9-9.88 9.9m8.41-18.31A11.82 11.82 0 0 0 12.05 0C5.49 0 .16 5.33.16 11.88c0 2.1.55 4.14 1.58 5.95L0 24l6.3-1.65a11.87 11.87 0 0 0 5.69 1.45h.01c6.55 0 11.88-5.33 11.89-11.88a11.82 11.82 0 0 0-3.48-8.41Z"/></svg>
+          </a>
+          <a href="tel:+551637909999" class="mobile-menu__social-btn" aria-label="Telefone">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.15 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2Z"/></svg>
+          </a>
+          <a href="#" class="mobile-menu__social-btn" aria-label="Facebook" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95Z"/></svg>
+          </a>
+          <a href="#" class="mobile-menu__social-btn" aria-label="Instagram" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg>
+          </a>
+        </div>
+
+        <div class="mobile-menu__auth">
+          <a href="login.html" class="btn btn-outline mobile-menu__auth-btn">Entrar</a>
+          <a href="cadastro.html" class="btn btn-outline mobile-menu__auth-btn">Cadastrar</a>
+        </div>
+
+        <hr class="mobile-menu__divider" />
+
+        <ul class="mobile-menu__list">
+          <li class="mobile-menu__item">
+            <a href="categoria.html?cat=Camisetas">Camisetas</a>
+          </li>
+          <li class="mobile-menu__item">
+            <a href="categoria.html?cat=Calçados">Calçados</a>
+          </li>
+          <li class="mobile-menu__item">
+            <a href="categoria.html?cat=Bolsas">Bolsas</a>
+          </li>
+          <li class="mobile-menu__item">
+            <a href="categoria.html?cat=Óculos">Óculos</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <div id="cart-drawer" class="drawer" aria-hidden="true">
+      <div class="drawer__backdrop" data-drawer-close></div>
+      <aside class="drawer__panel" role="dialog" aria-label="Sacola de compras">
+        <div class="drawer__head">
+          <h2 class="drawer__title">SACOLA</h2>
+          <button class="drawer__close" type="button" data-drawer-close aria-label="Fechar sacola">×</button>
+        </div>
+        <div class="drawer__body">
+          <div id="drawer-items"></div>
+        </div>
+        <div class="drawer__footer">
+          <div class="drawer__subtotal">
+            <span>Sub-total</span>
+            <strong id="drawer-subtotal" aria-live="polite">R$ 0,00</strong>
+          </div>
+          <a class="btn btn-primary btn-block" href="carrinho.html">Finalizar compra</a>
+          <button class="btn btn-outline btn-block" type="button" data-close-and-continue>Continuar comprando</button>
+        </div>
+      </aside>
+    </div>
+
+    <main id="main-content" class="pdp" itemscope itemtype="https://schema.org/Product">
+      <div class="container">
+
+        <div class="pdp__card">
+          <nav class="pdp__nav" aria-label="Categorias">
+            <ul class="pdp__nav-list">
+              <li><a href="categoria.html?cat=Camisetas" class="pdp__nav-link" data-cat-link="Camisetas">Camisetas</a></li>
+              <li><a href="categoria.html?cat=Calçados" class="pdp__nav-link" data-cat-link="Calçados">Calçados</a></li>
+              <li><a href="categoria.html?cat=Bolsas" class="pdp__nav-link" data-cat-link="Bolsas">Bolsas</a></li>
+              <li><a href="categoria.html?cat=Óculos" class="pdp__nav-link" data-cat-link="Óculos">Óculos</a></li>
+            </ul>
+          </nav>
+
+          <nav class="pdp__breadcrumb" aria-label="Navegação estrutural">
+            <ol>
+              <li><a href="home.html">Lilac</a></li>
+              <li><span id="product-breadcrumb-category">Camisetas</span></li>
+              <li aria-current="page"><strong id="product-breadcrumb-name">Produto</strong></li>
+            </ol>
+          </nav>
+        </div>
+
+        <div class="pdp__body">
+
+          <section class="pdp__product" aria-labelledby="product-title">
+
+            <div class="pdp__left">
+
+              <div class="gallery" aria-label="Galeria de imagens do produto">
+                <div id="product-thumbs" class="gallery__thumbs" role="list" aria-label="Miniaturas do produto"></div>
+                <div class="gallery__main-wrap">
+                  <figure class="gallery__main">
+                    <img id="product-main-img" src="" alt="Imagem principal do produto" itemprop="image" />
+                  </figure>
+                </div>
+              </div>
+
+              <section class="pdp__desc" aria-labelledby="desc-heading" itemprop="description">
+                <h2 id="desc-heading" class="pdp__desc-title">DETALHES DO PRODUTO</h2>
+                <p class="pdp__desc-text">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse tristique diam dapibus elit dapibus, ornare commodo elit malesuada. Curabitur non lacus eget ante lacinia laoreet. Proin interdum, mauris nec pharetra mollis, tellus libero vestibulum lectus, non mollis augue turpis a risus. Pellentesque non porta justo, in viverra mi. Sed facilisis vitae mauris nec bibendum. Nam porttitor felis at porttitor tristique. Phasellus mattis sagittis efficitur. Sed id sem ar...
+                </p>
+                <button class="pdp__desc-more" type="button">Ver mais +</button>
+              </section>
+            </div>
+
+            <div class="details" role="region" aria-label="Informações e compra do produto">
+              <div class="details__inner">
+                <h1 id="product-title" class="details__title" itemprop="name">Camiseta preta unissex gola careca</h1>
+
+                <div class="details__price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                  <meta itemprop="priceCurrency" content="BRL" />
+                  <del id="product-old-price" class="details__old" aria-label="Preço original">R$ 99,90</del>
+                  <strong id="product-now-price" class="details__now" aria-label="Preço atual" itemprop="price">R$ 79,92</strong>
+                  <span id="product-discount" class="details__discount" aria-label="Desconto aplicado">20% off</span>
+                </div>
+
+                <div class="details__payments" aria-label="Formas de pagamento">
+                  <span class="details__pay-pill">
+                    <span class="details__pay-label">Cartão</span>
+                    <span id="product-installments">3x de R$ 26,63 sem juros</span>
+                  </span>
+                  <span class="details__pay-pill">
+                    <span class="details__pay-label">PIX</span>
+                    <span id="product-pix">R$ 71,93 (-10%)</span>
+                  </span>
+                </div>
+
+                <div class="details__reviews">
+                  <button class="details__review-btn" type="button">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                    <span>0 avaliações</span>
+                  </button>
+                  <button class="details__review-btn" type="button">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>Avaliar este produto</span>
+                  </button>
+                </div>
+
+                <fieldset class="details__sizes">
+                  <legend class="details__label">Selecione o tamanho</legend>
+                  <div id="product-sizes" class="details__size-grid" role="radiogroup" aria-label="Tamanhos disponíveis"></div>
+                </fieldset>
+
+                <div class="details__colors">
+                  <span class="details__label">Outras cores</span>
+                  <div id="product-colors" class="details__color-grid"></div>
+                </div>
+
+                <button id="product-buy" class="details__buy" type="button">Comprar</button>
+
+                <button class="details__whatsapp" type="button">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                  <span>Comprar no WhatsApp</span>
+                </button>
+
+                <div class="details__shipping">
+                  <div class="details__shipping-head">
+                    <span class="details__label">Calcule prazos e frete</span>
+                    <a href="#" class="details__cep-link">Não sei meu CEP</a>
+                  </div>
+                  <div class="details__cep-row">
+                    <label class="sr-only" for="cep-product">CEP</label>
+                    <input
+                      id="cep-product"
+                      class="details__cep-input"
+                      type="text"
+                      placeholder="Digite seu CEP"
+                      inputmode="numeric"
+                      pattern="[0-9]{5}-?[0-9]{3}"
+                    />
+                    <button class="details__cep-btn" type="button">Calcular</button>
+                  </div>
+                </div>
+
+                <nav class="details__share" aria-label="Compartilhar produto">
+                  <span>Compartilhar</span>
+                  <a href="#" aria-label="Pinterest" rel="noopener noreferrer">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.372 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738a.36.36 0 01.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.632-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z"/></svg>
+                  </a>
+                  <a href="#" aria-label="Facebook" rel="noopener noreferrer">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                  </a>
+                  <a href="#" aria-label="E-mail" rel="noopener noreferrer">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 4l-10 8L2 4"/></svg>
+                  </a>
+                  <a href="#" aria-label="Copiar link" rel="noopener noreferrer">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/></svg>
+                  </a>
+                </nav>
+              </div>
+            </div>
+          </section>
+
+          <section class="buytogether" aria-labelledby="buytogether-heading">
+            <h2 id="buytogether-heading" class="buytogether__title">COMPRE JUNTO</h2>
+            <div class="buytogether__grid" id="buytogether-grid"></div>
+            <div class="buytogether__bar">
+              <span class="buytogether__bar-text">Selecione o produto desejado acima para adicionar à sua compra</span>
+              <button class="buytogether__bar-btn" type="button">Adicionar ao carrinho</button>
+            </div>
+          </section>
+
+          <section class="related" aria-labelledby="related-heading">
+            <h2 id="related-heading" class="related__title">RELACIONADOS</h2>
+            <div class="related__grid" id="product-related"></div>
+          </section>
+
+        </div>
+      </div>
+
+      <section class="benefits" aria-labelledby="benefits-heading-pdp">
+        <div class="container">
+        <h2 id="benefits-heading-pdp" class="sr-only">Benefícios da loja</h2>
+        <div class="benefits__carousel carousel">
+          <button class="carousel__btn carousel__btn--prev benefits__arrow" type="button" aria-label="Benefício anterior" data-carousel-prev>‹</button>
+          <ul class="benefits__grid carousel__track" role="list">
+            <li class="benefit">
+              <span class="benefit__icon" aria-hidden="true">
+                <img src="assets/img/icons/feature-shipping.svg" alt="" width="24" height="24">
+              </span>
+              <div>
+                <strong class="benefit__title">Entrega rápida</strong>
+                <p class="benefit__text">Para todo o país</p>
+              </div>
+            </li>
+            <li class="benefit">
+              <span class="benefit__icon" aria-hidden="true">
+                <img src="assets/img/icons/feature-credit-card.svg" alt="" width="24" height="24">
+              </span>
+              <div>
+                <strong class="benefit__title">Parcele suas compras</strong>
+                <p class="benefit__text">Em todos os cartões de crédito</p>
+              </div>
+            </li>
+            <li class="benefit">
+              <span class="benefit__icon" aria-hidden="true">
+                <img src="assets/img/icons/feature-security.svg" alt="" width="24" height="24">
+              </span>
+              <div>
+                <strong class="benefit__title">Loja segura</strong>
+                <p class="benefit__text">Compre com segurança</p>
+              </div>
+            </li>
+            <li class="benefit">
+              <span class="benefit__icon" aria-hidden="true">
+                <img src="assets/img/icons/feature-catalog.svg" alt="" width="24" height="24">
+              </span>
+              <div>
+                <strong class="benefit__title">Todos os produtos</strong>
+                <p class="benefit__text">Estão à pronta entrega</p>
+              </div>
+            </li>
+          </ul>
+          <button class="carousel__btn carousel__btn--next benefits__arrow" type="button" aria-label="Próximo benefício" data-carousel-next>›</button>
+        </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="newsletter-heading">
+        <div class="container newsletter">
+          <img class="newsletter__icon" src="assets/img/icons/ui-newsletter.svg" alt="" width="56" height="56" aria-hidden="true" />
+          <h2 id="newsletter-heading" class="newsletter__title">NEWSLETTER</h2>
+          <p class="newsletter__desc">
+            Digite seu e-mail abaixo e se cadastre para receber novidades!
+          </p>
+          <form class="newsletter__form" action="#" method="post">
+            <label class="sr-only" for="newsletter-email">Seu e-mail</label>
+            <input
+              id="newsletter-email"
+              class="field"
+              type="email"
+              placeholder="Digite seu e-mail aqui"
+              required
+              autocomplete="email"
+            />
+            <button class="btn btn-primary" type="submit">Enviar</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer-site" aria-label="Rodapé do site">
+      <div class="container">
+        <div class="footer">
+          <div class="footer__inner">
+            <div class="footer__social">
+              <h2 class="footer__heading">Redes sociais</h2>
+              <ul class="footer__social-list">
+                <li>
+                  <a href="#" rel="noopener noreferrer" class="footer__social-link">
+                    <svg class="footer__social-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg>
+                    <span>Instagram</span>
+                    <span class="footer__social-arrow" aria-hidden="true">›</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" rel="noopener noreferrer" class="footer__social-link">
+                    <svg class="footer__social-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95Z"/></svg>
+                    <span>Facebook</span>
+                    <span class="footer__social-arrow" aria-hidden="true">›</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" rel="noopener noreferrer" class="footer__social-link">
+                    <svg class="footer__social-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 5.82s.51.5 0 0A4.278 4.278 0 0 1 15.54 3h-3.09v12.4a2.592 2.592 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48Z"/></svg>
+                    <span>Tiktok</span>
+                    <span class="footer__social-arrow" aria-hidden="true">›</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" rel="noopener noreferrer" class="footer__social-link">
+                    <svg class="footer__social-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 15l5.19-3L10 9v6m11.56-7.83c.13.47.22 1.1.28 1.9.07.8.1 1.49.1 2.09L22 12c0 2.19-.16 3.8-.44 4.83-.25.9-.83 1.48-1.73 1.73-.47.13-1.33.22-2.65.28-1.3.07-2.49.1-3.59.1L12 19c-4.19 0-6.8-.16-7.83-.44-.9-.25-1.48-.83-1.73-1.73-.13-.47-.22-1.1-.28-1.9-.07-.8-.1-1.49-.1-2.09L2 12c0-2.19.16-3.8.44-4.83.25-.9.83-1.48 1.73-1.73.47-.13 1.33-.22 2.65-.28 1.3-.07 2.49-.1 3.59-.1L12 5c4.19 0 6.8.16 7.83.44.9.25 1.48.83 1.73 1.73Z"/></svg>
+                    <span>YouTube</span>
+                    <span class="footer__social-arrow" aria-hidden="true">›</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="footer__grid">
+              <div class="footer__col">
+                <h2 class="footer__heading">Institucional</h2>
+                <ul class="footer__list">
+                  <li><a href="#">Quem somos</a></li>
+                  <li><a href="#">Trocas e devoluções</a></li>
+                  <li><a href="#">Política de privacidade</a></li>
+                  <li><a href="#">Entrega</a></li>
+                </ul>
+              </div>
+              <div class="footer__col">
+                <h2 class="footer__heading">Minha conta</h2>
+                <ul class="footer__list">
+                  <li><a href="#">Fale conosco</a></li>
+                  <li><a href="#">Meus dados</a></li>
+                  <li><a href="#">Meus pedidos</a></li>
+                  <li><a href="#">Mapa do site</a></li>
+                </ul>
+              </div>
+              <div class="footer__col">
+                <h2 class="footer__heading">Categorias</h2>
+                <ul class="footer__list">
+                  <li><a href="categoria.html?cat=Camisetas">Camisetas</a></li>
+                  <li><a href="categoria.html?cat=Calçados">Calças</a></li>
+                  <li><a href="#">Jaquetas</a></li>
+                  <li><a href="categoria.html?cat=Calçados">Sapatos</a></li>
+                  <li><a href="categoria.html?cat=Óculos">Óculos</a></li>
+                  <li><a href="#">Winter 2024</a></li>
+                </ul>
+              </div>
+              <div class="footer__col">
+                <h2 class="footer__heading">Fale conosco</h2>
+                <address class="footer__list footer__address">
+                  <p>Telefone: <a href="tel:+551637909999">(16) 3799-9999</a></p>
+                  <p>WhatsApp: <a href="https://wa.me/5516999999999" rel="noopener noreferrer">(16) 99999-9999</a></p>
+                  <p><a href="mailto:contato@lime.com.br">contato@lime.com.br</a></p>
+                  <p>De segunda à sexta das 9h às 12h e das 14h às 18h</p>
+                  <p>Av. Distrito Federal, 1570 - São José, Franca - SP, 14401-342</p>
+                </address>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section class="footer-strip" aria-label="Informações de pagamento, segurança, entrega e plataforma">
+          <div class="footer-strip__item footer-strip__item--pagamento">
+            <h3 class="footer-strip__label">Pagamento</h3>
+            <div class="footer-strip__icons" role="list" aria-label="Bandeiras de pagamento aceitas">
+              <img src="assets/img/icons/payment-boleto.svg" alt="Boleto" loading="lazy" />
+              <img src="assets/img/icons/payment-visa.svg" alt="Visa" loading="lazy" />
+              <img src="assets/img/icons/payment-mastercard.svg" alt="Mastercard" loading="lazy" />
+              <img src="assets/img/icons/payment-amex.svg" alt="American Express" loading="lazy" />
+              <img src="assets/img/icons/payment-hipercard.svg" alt="Hipercard" loading="lazy" />
+              <img src="assets/img/icons/payment-aura.svg" alt="Aura" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="footer-strip__item">
+            <h3 class="footer-strip__label">Segurança</h3>
+            <div class="footer-strip__brand">
+              <img src="assets/img/icons/partner-google.svg" alt="Google" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="footer-strip__item">
+            <h3 class="footer-strip__label">Entrega</h3>
+            <div class="footer-strip__brand">
+              <img src="assets/img/icons/partner-correios.svg" alt="Correios" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="footer-strip__item">
+            <h3 class="footer-strip__label">Plataforma</h3>
+            <div class="footer-strip__brand">
+              <img src="assets/img/icons/partner-irroba.svg" alt="irroba" loading="lazy" />
+            </div>
+          </div>
+        </section>
+      </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="assets/js/utils.js"></script>
+    <script src="assets/js/products.js"></script>
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/app.js"></script>
+    <script src="assets/js/pages/product.js?v=4"></script>
+  </body>
+</html>

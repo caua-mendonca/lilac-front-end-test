@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Lilac — Explore nossa coleção de camisetas, calçados, bolsas e óculos com até 20% de desconto e frete para todo o Brasil."
+    />
+    <title>Camisetas — Lilac</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+
+  <body>
+    <a class="sr-only sr-only--focusable" href="#main-content">Ir para o conteúdo principal</a>
+
+    <div class="topbar">
+      <span class="topbar__text">Digite o texto informativo aqui</span>
+      <img class="topbar__img" src="assets/img/banners/topbar.svg" alt="Digite o texto informativo aqui" />
+    </div>
+
+    <header class="header">
+      <div class="container">
+        <div class="header__row">
+          <div class="header__left">
+            <div class="category-menu">
+              <button class="iconbtn" type="button" aria-label="Abrir menu de categorias" aria-expanded="false" data-menu-open>
+                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </button>
+              <div class="category-menu__dropdown" aria-hidden="true">
+                <div class="category-menu__head" data-menu-open>
+                  <span class="category-menu__head-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                      <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    </svg>
+                  </span>
+                  <span class="category-menu__head-title">MAIS CATEGORIAS</span>
+                </div>
+                <ul class="category-menu__list">
+                  <li><a href="categoria.html?cat=Camisetas">Camisetas <svg class="category-menu__chevron" viewBox="0 0 12 8" fill="none"><path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+                  <li><a href="categoria.html?cat=Calçados">Calçados</a></li>
+                  <li><a href="categoria.html?cat=Bolsas">Bolsas <svg class="category-menu__chevron" viewBox="0 0 12 8" fill="none"><path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+                  <li><a href="categoria.html?cat=Óculos">Óculos</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="search-menu">
+              <button class="iconbtn" type="button" aria-label="Buscar produtos" data-search-open>
+                <img src="assets/img/icons/ui-search.svg" alt="" width="16" height="16" aria-hidden="true" />
+              </button>
+              <form class="searchbar" role="search" aria-label="Buscar produtos no site" action="#" method="get" aria-hidden="true">
+                <span class="searchbar__icon">
+                  <img src="assets/img/icons/ui-search.svg" alt="" width="16" height="16" aria-hidden="true" />
+                </span>
+                <label class="sr-only" for="search">Buscar produtos</label>
+                <input id="search" type="search" placeholder="Digite o que você procura" autocomplete="off" />
+                <button class="searchbar__close" type="button" data-search-close aria-label="Fechar busca">×</button>
+              </form>
+            </div>
+          </div>
+
+          <a class="header__brand" href="home.html">
+            <img src="assets/img/icons/brand-logo-lilac.svg" alt="Lilac — Página inicial" class="header__logo" />
+          </a>
+
+          <div class="header__actions">
+            <div class="user-menu">
+              <button class="iconbtn" type="button" aria-label="Minha conta" data-user-toggle>
+                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    d="M12 12a4.5 4.5 0 1 0-4.5-4.5A4.5 4.5 0 0 0 12 12Zm0 2c-4.5 0-8 2.3-8 5v1h16v-1c0-2.7-3.5-5-8-5Z"
+                    fill="currentColor"
+                    opacity="0.9"
+                  />
+                </svg>
+              </button>
+              <div class="user-menu__dropdown" aria-hidden="true">
+                <a href="cadastro.html">Cadastrar</a>
+                <a href="login.html">Entrar</a>
+                <span class="user-menu__avatar">
+                  <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M12 12a4.5 4.5 0 1 0-4.5-4.5A4.5 4.5 0 0 0 12 12Zm0 2c-4.5 0-8 2.3-8 5v1h16v-1c0-2.7-3.5-5-8-5Z" fill="currentColor" opacity="0.9" />
+                  </svg>
+                </span>
+              </div>
+            </div>
+
+            <button class="iconbtn cartbtn" type="button" aria-label="Abrir sacola de compras" data-drawer-open>
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path
+                  d="M7 9V7a5 5 0 0 1 10 0v2h3l-1 12H5L4 9h3Zm2 0h6V7a3 3 0 0 0-6 0v2Z"
+                  fill="currentColor"
+                  opacity="0.9"
+                />
+              </svg>
+              <span id="cart-count" class="badge" aria-live="polite" aria-atomic="true">0</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <nav id="mobile-menu" class="mobile-menu mobile-only" aria-label="Menu principal" aria-hidden="true">
+      <div class="mobile-menu__backdrop" data-menu-close></div>
+      <div class="mobile-menu__panel" role="dialog" aria-label="Menu">
+        <div class="mobile-menu__head">
+          <span class="mobile-menu__title">MENU</span>
+          <button class="mobile-menu__close" type="button" data-menu-close aria-label="Fechar menu">×</button>
+        </div>
+
+        <div class="mobile-menu__social">
+          <a href="https://wa.me/5516999999999" class="mobile-menu__social-btn" aria-label="WhatsApp" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.29-.15-1.7-.84-1.96-.93-.27-.1-.46-.15-.65.14-.19.3-.74.94-.91 1.13-.17.19-.34.22-.63.07-.29-.14-1.22-.45-2.33-1.43-.86-.77-1.44-1.72-1.61-2.01-.17-.29-.02-.45.13-.59.13-.13.29-.34.43-.51.15-.17.19-.29.29-.48.1-.2.05-.37-.02-.51-.07-.15-.65-1.57-.89-2.15-.24-.57-.48-.49-.65-.5h-.56c-.19 0-.51.07-.77.37-.27.29-1.02 1-1.02 2.43s1.04 2.82 1.19 3.02c.14.19 2.05 3.13 4.97 4.39.69.3 1.23.48 1.65.61.7.22 1.33.19 1.83.12.56-.08 1.7-.7 1.94-1.37.24-.67.24-1.25.17-1.37-.07-.12-.27-.19-.56-.34m-5.42 7.4h-.03a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 6.99c0 5.46-4.44 9.9-9.88 9.9m8.41-18.31A11.82 11.82 0 0 0 12.05 0C5.49 0 .16 5.33.16 11.88c0 2.1.55 4.14 1.58 5.95L0 24l6.3-1.65a11.87 11.87 0 0 0 5.69 1.45h.01c6.55 0 11.88-5.33 11.89-11.88a11.82 11.82 0 0 0-3.48-8.41Z"/></svg>
+          </a>
+          <a href="tel:+551637909999" class="mobile-menu__social-btn" aria-label="Telefone">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.15 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2Z"/></svg>
+          </a>
+          <a href="#" class="mobile-menu__social-btn" aria-label="Facebook" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95Z"/></svg>
+          </a>
+          <a href="#" class="mobile-menu__social-btn" aria-label="Instagram" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg>
+          </a>
+        </div>
+
+        <div class="mobile-menu__auth">
+          <a href="login.html" class="btn btn-outline mobile-menu__auth-btn">Entrar</a>
+          <a href="cadastro.html" class="btn btn-outline mobile-menu__auth-btn">Cadastrar</a>
+        </div>
+
+        <hr class="mobile-menu__divider" />
+
+        <ul class="mobile-menu__list">
+          <li class="mobile-menu__item">
+            <a href="categoria.html?cat=Camisetas">Camisetas</a>
+          </li>
+          <li class="mobile-menu__item">
+            <a href="categoria.html?cat=Calçados">Calçados</a>
+          </li>
+          <li class="mobile-menu__item">
+            <a href="categoria.html?cat=Bolsas">Bolsas</a>
+          </li>
+          <li class="mobile-menu__item">
+            <a href="categoria.html?cat=Óculos">Óculos</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <div id="cart-drawer" class="drawer" aria-hidden="true">
+      <div class="drawer__backdrop" data-drawer-close></div>
+      <aside class="drawer__panel" role="dialog" aria-label="Sacola de compras">
+        <div class="drawer__head">
+          <h2 class="drawer__title">SACOLA</h2>
+          <button class="drawer__close" type="button" data-drawer-close aria-label="Fechar sacola">×</button>
+        </div>
+        <div class="drawer__body">
+          <div id="drawer-items"></div>
+        </div>
+        <div class="drawer__footer">
+          <div class="drawer__subtotal">
+            <span>Sub-total</span>
+            <strong id="drawer-subtotal" aria-live="polite">R$ 0,00</strong>
+          </div>
+          <a class="btn btn-primary btn-block" href="carrinho.html">Finalizar compra</a>
+          <button class="btn btn-outline btn-block" type="button" data-close-and-continue>Continuar comprando</button>
+        </div>
+      </aside>
+    </div>
+
+    <main id="main-content">
+      <section class="catpage" aria-labelledby="catpage-title">
+        <div class="container">
+          <div class="catpage__card">
+            <nav class="catpage__nav" aria-label="Categorias de produtos">
+              <ul class="catpage__nav-list">
+                <li><a href="categoria.html?cat=Camisetas" class="catpage__nav-link" data-cat-link="Camisetas">Camisetas</a></li>
+                <li><a href="categoria.html?cat=Calçados" class="catpage__nav-link" data-cat-link="Calçados">Calçados</a></li>
+                <li><a href="categoria.html?cat=Bolsas" class="catpage__nav-link" data-cat-link="Bolsas">Bolsas</a></li>
+                <li><a href="categoria.html?cat=Óculos" class="catpage__nav-link" data-cat-link="Óculos">Óculos</a></li>
+              </ul>
+            </nav>
+
+            <nav class="catpage__breadcrumb" aria-label="Navegação estrutural">
+              <ol>
+                <li><a href="home.html">Lilac</a></li>
+                <li aria-current="page"><strong id="breadcrumb-cat">Camisetas</strong></li>
+              </ol>
+            </nav>
+
+            <div class="catpage__header">
+              <h1 class="catpage__title" id="catpage-title">Camisetas</h1>
+              <div class="catpage__controls">
+                <button class="catpage__filter" type="button" aria-expanded="false" aria-controls="filter-panel" data-filter-toggle>
+                  <span>Filtros</span>
+                  <svg class="catpage__filter-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+                    <path d="M7 10l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+                <button class="catpage__sort" type="button" aria-haspopup="listbox" aria-label="Ordenar produtos">
+                  <span>Mais populares</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+                    <path d="M7 10l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div id="filter-panel" class="filters" aria-label="Filtros de produtos" hidden>
+              <div class="filters__bar">
+                <div class="filters__tags" id="filter-tags">
+                  <strong class="filters__bar-label">Filtrar por</strong>
+                </div>
+                <div class="filters__bar-actions">
+                  <button class="filters__clear" type="button" data-filter-clear>Limpar tudo</button>
+                  <button class="filters__close" type="button" aria-label="Fechar filtros" data-filter-toggle>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+                      <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="filters__grid">
+                <fieldset class="filters__group">
+                  <legend class="filters__group-title">Faixa de preço</legend>
+                  <div class="filters__price">
+                    <div class="filters__price-labels">
+                      <span id="price-label-min">R$ 50,00</span>
+                      <span id="price-label-max">R$ 250,00</span>
+                    </div>
+                    <div class="filters__range-wrap">
+                      <div class="filters__range-track"></div>
+                      <div class="filters__range-fill" id="range-fill"></div>
+                      <input
+                        class="filters__range filters__range--min"
+                        type="range"
+                        min="50"
+                        max="250"
+                        value="50"
+                        step="10"
+                        id="price-min"
+                        aria-label="Preço mínimo"
+                      />
+                      <input
+                        class="filters__range filters__range--max"
+                        type="range"
+                        min="50"
+                        max="250"
+                        value="250"
+                        step="10"
+                        id="price-max"
+                        aria-label="Preço máximo"
+                      />
+                    </div>
+                    <div class="filters__price-inputs">
+                      <input class="filters__input" type="text" placeholder="Mínimo" id="input-min" aria-label="Preço mínimo" />
+                      <input class="filters__input" type="text" placeholder="Máximo" id="input-max" aria-label="Preço máximo" />
+                    </div>
+                    <button class="filters__submit" type="button">Filtrar</button>
+                  </div>
+                </fieldset>
+
+                <fieldset class="filters__group">
+                  <legend class="filters__group-title">Tamanho</legend>
+                  <div class="filters__sizes">
+                    <button class="filters__size" type="button" data-filter-size="P">P</button>
+                    <button class="filters__size" type="button" data-filter-size="M">M</button>
+                    <button class="filters__size is-active" type="button" data-filter-size="G" aria-pressed="true">G</button>
+                    <button class="filters__size" type="button" data-filter-size="GG">GG</button>
+                  </div>
+                </fieldset>
+
+                <fieldset class="filters__group">
+                  <legend class="filters__group-title">Cores</legend>
+                  <div class="filters__colors">
+                    <button class="filters__color is-active" type="button" data-filter-color="Preto" aria-pressed="true">
+                      <span class="filters__color-dot" style="background:#000000"></span>
+                      <span>Preto</span>
+                    </button>
+                    <button class="filters__color" type="button" data-filter-color="Marrom">
+                      <span class="filters__color-dot" style="background:#5B3220"></span>
+                      <span>Marrom</span>
+                    </button>
+                    <button class="filters__color" type="button" data-filter-color="Azul">
+                      <span class="filters__color-dot" style="background:#202D5B"></span>
+                      <span>Azul</span>
+                    </button>
+                    <button class="filters__color" type="button" data-filter-color="Cinza">
+                      <span class="filters__color-dot" style="background:#696969"></span>
+                      <span>Cinza</span>
+                    </button>
+                  </div>
+                </fieldset>
+
+                <fieldset class="filters__group">
+                  <legend class="filters__group-title">Material principal</legend>
+                  <div class="filters__materials">
+                    <button class="filters__pill is-active" type="button" data-filter-material="Lycra" aria-pressed="true">Lycra</button>
+                    <button class="filters__pill" type="button" data-filter-material="Tecido">Tecido</button>
+                  </div>
+                </fieldset>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="catpage-title">
+        <div class="container">
+          <div id="category-grid" class="catpage__grid" aria-live="polite"></div>
+
+          <div class="catpage__loadmore">
+            <button class="btn btn-outline catpage__loadmore-btn" type="button" id="load-more-btn">
+              Carregar mais produtos
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section catpage__benefits benefits" aria-labelledby="benefits-heading">
+        <div class="container">
+          <h2 id="benefits-heading" class="sr-only">Benefícios da loja</h2>
+          <div class="benefits__carousel carousel">
+          <button class="carousel__btn carousel__btn--prev benefits__arrow" type="button" aria-label="Benefício anterior" data-carousel-prev>‹</button>
+          <ul class="benefits__grid carousel__track" role="list">
+            <li class="benefit">
+              <span class="benefit__icon" aria-hidden="true">
+                <img src="assets/img/icons/feature-shipping.svg" alt="" width="24" height="24">
+              </span>
+              <div>
+                <strong class="benefit__title">Entrega rápida</strong>
+                <p class="benefit__text">Para todo o país</p>
+              </div>
+            </li>
+            <li class="benefit">
+              <span class="benefit__icon" aria-hidden="true">
+                <img src="assets/img/icons/feature-credit-card.svg" alt="" width="24" height="24">
+              </span>
+              <div>
+                <strong class="benefit__title">Parcele suas compras</strong>
+                <p class="benefit__text">Em todos os cartões de crédito</p>
+              </div>
+            </li>
+            <li class="benefit">
+              <span class="benefit__icon" aria-hidden="true">
+                <img src="assets/img/icons/feature-security.svg" alt="" width="24" height="24">
+              </span>
+              <div>
+                <strong class="benefit__title">Loja segura</strong>
+                <p class="benefit__text">Compre com segurança</p>
+              </div>
+            </li>
+            <li class="benefit">
+              <span class="benefit__icon" aria-hidden="true">
+                <img src="assets/img/icons/feature-catalog.svg" alt="" width="24" height="24">
+              </span>
+              <div>
+                <strong class="benefit__title">Todos os produtos</strong>
+                <p class="benefit__text">Estão à pronta entrega</p>
+              </div>
+            </li>
+          </ul>
+          <button class="carousel__btn carousel__btn--next benefits__arrow" type="button" aria-label="Próximo benefício" data-carousel-next>›</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="newsletter-heading">
+        <div class="container newsletter">
+          <img class="newsletter__icon" src="assets/img/icons/ui-newsletter.svg" alt="" width="56" height="56" aria-hidden="true" />
+          <h2 id="newsletter-heading" class="newsletter__title">NEWSLETTER</h2>
+          <p class="newsletter__desc">
+            Digite seu e-mail abaixo e se cadastre para receber novidades!
+          </p>
+          <form class="newsletter__form" action="#" method="post">
+            <label class="sr-only" for="newsletter-email">Seu e-mail</label>
+            <input
+              id="newsletter-email"
+              class="field"
+              type="email"
+              placeholder="Digite seu e-mail aqui"
+              required
+              autocomplete="email"
+            />
+            <button class="btn btn-primary" type="submit">Enviar</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer-site" aria-label="Rodapé do site">
+      <div class="container">
+        <div class="footer">
+          <div class="footer__inner">
+            <div class="footer__social">
+              <h2 class="footer__heading">Redes sociais</h2>
+              <ul class="footer__social-list">
+                <li>
+                  <a href="#" rel="noopener noreferrer" class="footer__social-link">
+                    <svg class="footer__social-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg>
+                    <span>Instagram</span>
+                    <span class="footer__social-arrow" aria-hidden="true">›</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" rel="noopener noreferrer" class="footer__social-link">
+                    <svg class="footer__social-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95Z"/></svg>
+                    <span>Facebook</span>
+                    <span class="footer__social-arrow" aria-hidden="true">›</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" rel="noopener noreferrer" class="footer__social-link">
+                    <svg class="footer__social-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 5.82s.51.5 0 0A4.278 4.278 0 0 1 15.54 3h-3.09v12.4a2.592 2.592 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48Z"/></svg>
+                    <span>Tiktok</span>
+                    <span class="footer__social-arrow" aria-hidden="true">›</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" rel="noopener noreferrer" class="footer__social-link">
+                    <svg class="footer__social-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 15l5.19-3L10 9v6m11.56-7.83c.13.47.22 1.1.28 1.9.07.8.1 1.49.1 2.09L22 12c0 2.19-.16 3.8-.44 4.83-.25.9-.83 1.48-1.73 1.73-.47.13-1.33.22-2.65.28-1.3.07-2.49.1-3.59.1L12 19c-4.19 0-6.8-.16-7.83-.44-.9-.25-1.48-.83-1.73-1.73-.13-.47-.22-1.1-.28-1.9-.07-.8-.1-1.49-.1-2.09L2 12c0-2.19.16-3.8.44-4.83.25-.9.83-1.48 1.73-1.73.47-.13 1.33-.22 2.65-.28 1.3-.07 2.49-.1 3.59-.1L12 5c4.19 0 6.8.16 7.83.44.9.25 1.48.83 1.73 1.73Z"/></svg>
+                    <span>YouTube</span>
+                    <span class="footer__social-arrow" aria-hidden="true">›</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="footer__grid">
+              <div class="footer__col">
+                <h2 class="footer__heading">Institucional</h2>
+                <ul class="footer__list">
+                  <li><a href="#">Quem somos</a></li>
+                  <li><a href="#">Trocas e devoluções</a></li>
+                  <li><a href="#">Política de privacidade</a></li>
+                  <li><a href="#">Entrega</a></li>
+                </ul>
+              </div>
+              <div class="footer__col">
+                <h2 class="footer__heading">Minha conta</h2>
+                <ul class="footer__list">
+                  <li><a href="#">Fale conosco</a></li>
+                  <li><a href="#">Meus dados</a></li>
+                  <li><a href="#">Meus pedidos</a></li>
+                  <li><a href="#">Mapa do site</a></li>
+                </ul>
+              </div>
+              <div class="footer__col">
+                <h2 class="footer__heading">Categorias</h2>
+                <ul class="footer__list">
+                  <li><a href="categoria.html?cat=Camisetas">Camisetas</a></li>
+                  <li><a href="categoria.html?cat=Calçados">Calças</a></li>
+                  <li><a href="#">Jaquetas</a></li>
+                  <li><a href="categoria.html?cat=Calçados">Sapatos</a></li>
+                  <li><a href="categoria.html?cat=Óculos">Óculos</a></li>
+                  <li><a href="#">Winter 2024</a></li>
+                </ul>
+              </div>
+              <div class="footer__col">
+                <h2 class="footer__heading">Fale conosco</h2>
+                <address class="footer__list footer__address">
+                  <p>Telefone: <a href="tel:+551637909999">(16) 3799-9999</a></p>
+                  <p>WhatsApp: <a href="https://wa.me/5516999999999" rel="noopener noreferrer">(16) 99999-9999</a></p>
+                  <p><a href="mailto:contato@lime.com.br">contato@lime.com.br</a></p>
+                  <p>De segunda à sexta das 9h às 12h e das 14h às 18h</p>
+                  <p>Av. Distrito Federal, 1570 - São José, Franca - SP, 14401-342</p>
+                </address>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section class="footer-strip" aria-label="Informações de pagamento, segurança, entrega e plataforma">
+          <div class="footer-strip__item footer-strip__item--pagamento">
+            <h3 class="footer-strip__label">Pagamento</h3>
+            <div class="footer-strip__icons" role="list" aria-label="Bandeiras de pagamento aceitas">
+              <img src="assets/img/icons/payment-boleto.svg" alt="Boleto" loading="lazy" />
+              <img src="assets/img/icons/payment-visa.svg" alt="Visa" loading="lazy" />
+              <img src="assets/img/icons/payment-mastercard.svg" alt="Mastercard" loading="lazy" />
+              <img src="assets/img/icons/payment-amex.svg" alt="American Express" loading="lazy" />
+              <img src="assets/img/icons/payment-hipercard.svg" alt="Hipercard" loading="lazy" />
+              <img src="assets/img/icons/payment-aura.svg" alt="Aura" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="footer-strip__item">
+            <h3 class="footer-strip__label">Segurança</h3>
+            <div class="footer-strip__brand">
+              <img src="assets/img/icons/partner-google.svg" alt="Google" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="footer-strip__item">
+            <h3 class="footer-strip__label">Entrega</h3>
+            <div class="footer-strip__brand">
+              <img src="assets/img/icons/partner-correios.svg" alt="Correios" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="footer-strip__item">
+            <h3 class="footer-strip__label">Plataforma</h3>
+            <div class="footer-strip__brand">
+              <img src="assets/img/icons/partner-irroba.svg" alt="irroba" loading="lazy" />
+            </div>
+          </div>
+        </section>
+      </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="assets/js/utils.js"></script>
+    <script src="assets/js/products.js"></script>
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/app.js"></script>
+    <script src="assets/js/pages/category.js"></script>
+  </body>
+</html>
