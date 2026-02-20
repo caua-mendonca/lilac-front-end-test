@@ -1,0 +1,56 @@
+{
+	"name": "lilac-front-end-test",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Teste prático de Front-End — E-commerce Lilac. Layout responsivo construído com HTML5 semântico, CSS3/Sass (SCSS + BEM), JavaScript vanilla e jQuery. Inclui catálogo de produtos, carrinho de compras, página de produto e pipeline de build com Gulp.",
+	"author": {
+		"name": "Cauã Mendonça",
+		"email": "devcauamartello@gmail.com",
+		"url": "https://github.com/caua-mendonca"
+	},
+	"contributors": [
+		{
+			"name": "Cauã Mendonça",
+			"email": "devcauamartello@gmail.com",
+			"url": "https://github.com/caua-mendonca"
+		}
+	],
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/cMendoncaaa/lilac-front-end-test.git"
+	},
+	"homepage": "https://github.com/cMendoncaaa/lilac-front-end-test#readme",
+	"bugs": {
+		"url": "https://github.com/cMendoncaaa/lilac-front-end-test/issues"
+	},
+	"keywords": [
+		"e-commerce",
+		"front-end",
+		"gulp"
+	],
+	"engines": {
+		"node": ">=18.0.0",
+		"npm": ">=9.0.0"
+	},
+	"browserslist": [
+		"> 1%",
+		"last 2 versions",
+		"not dead"
+	],
+	"scripts": {
+		"dev": "gulp dev",
+		"build": "gulp build",
+		"clean": "gulp clean"
+	},
+	"devDependencies": {
+		"autoprefixer": "^10.4.20",
+		"browser-sync": "^3.0.4",
+		"cssnano": "^7.0.7",
+		"gulp": "^5.0.0",
+		"gulp-postcss": "^10.0.0",
+		"gulp-sass": "^6.0.0",
+		"gulp-sourcemaps": "^3.0.0",
+		"sass": "^1.77.8"
+	}
+}
